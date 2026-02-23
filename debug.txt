@@ -1,0 +1,4 @@
+target_group height: 368
+radio_timeline geometry: PyQt6.QtCore.QRect(21, 76, 423, 24), isVisible: True
+chk_master_like geometry: PyQt6.QtCore.QRect(21, 196, 423, 24), isVisible: True
+QLabel 'Otonom Bot İzinleri ': geometry=PyQt6.QtCore.QRect(21, 164, 423, 17), isVisible=True
